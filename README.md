@@ -29,3 +29,7 @@ I am an aspiring data analyst interested in using data to answer business questi
 - **GitHub:** [AlhNobleman](https://github.com/AlhNobleman)
 
 > Project outputs are portfolio demonstrations. Please refer to each project README for its scope, assumptions, and interpretation notes.
+
+## Power BI UI/UX Projects
+
+- [Modern Power BI UI/UX — Sales Analysis Dashboard](Healthcare%20Analytics/Modern%20Power%20BI%20UI-UX%20Sales%20Analysis%20Dashboard/README.md)
