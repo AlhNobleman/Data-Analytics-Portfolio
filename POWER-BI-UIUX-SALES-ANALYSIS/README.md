@@ -12,10 +12,11 @@ A Power BI report built as a practical exercise in **modern dashboard UI/UX desi
 
 ## Report Contents
 
-| Page | Purpose |
-|---|---|
-| **Home** | Introduces the report and summarizes Units Sold, Net Sales, Cost of Goods and Net Profit. |
-| **Period** | Presents sales and profitability KPIs, monthly trend charts and a detailed period table. |
+## 📈 Dashboard Preview
+
+![Homepage](https://github.com/AlhNobleman/Data-Analytics-Portfolio/blob/main/POWER-BI-UIUX-SALES-ANALYSIS/Screenshots/Homepage.png)
+![Period page](https://github.com/AlhNobleman/Data-Analytics-Portfolio/blob/main/POWER-BI-UIUX-SALES-ANALYSIS/Screenshots/Period_page.png)
+
 
 The report covers **September 2021 – December 2022**. The exported report shows 1,125,788 units sold, gross sales of approximately $127.9M, net sales of approximately $118.7M, cost of goods of approximately $101.8M and profit of approximately $16.9M.
 
