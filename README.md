@@ -14,6 +14,7 @@ Welcome to my data analytics portfolio. This repository showcases practical proj
 
 | Project | Summary | Tools | Repository |
 |---|---|---|---|
+| **Power BI UI/UX Sales Analysis** | Modern report layout, navigation, KPI cards and interactive filtering. | Power BI, Power Query, DAX | [View project](POWER-BI-UIUX-SALES-ANALYSIS/) |
 | **Healthcare Analytics Dashboard** | Healthcare operations dashboard exploring patient volume, year-to-date patient counts, average length of stay, and bed occupancy indicators. | Power BI, Power Query, DAX | [View project](https://github.com/AlhNobleman/Data-Analytics-Portfolio/tree/main/Healthcare%20Analytics) |
 | **DecisionMart Inventory Dashboard** | Inventory and sales analysis with stock-status monitoring and product opportunity insights. | Excel, SQL | [View project](https://github.com/AlhNobleman/Data-Analytics-Portfolio/tree/main/DecisionMart_LTD%20_Inventory_Dashboard) |
 | **Retail Store Sales** | Retail sales dashboard exploring revenue trends, customer behaviour, and product performance. | Excel, SQL, Tableau | [View project](https://github.com/AlhNobleman/Data-Analytics-Portfolio/tree/main/RETAIL-STORE-SALES) |
@@ -29,7 +30,3 @@ I am an aspiring data analyst interested in using data to answer business questi
 - **GitHub:** [AlhNobleman](https://github.com/AlhNobleman)
 
 > Project outputs are portfolio demonstrations. Please refer to each project README for its scope, assumptions, and interpretation notes.
-
-| Project | Summary | Tools | Repository |
-|---|---|---|---|
-| **Power BI UI/UX Sales Analysis** | Modern report layout, navigation, KPI cards and interactive filtering. | Power BI | [View project](POWER-BI-UIUX-SALES-ANALYSIS/) |
