@@ -1,16 +1,10 @@
 # Sales Analysis Dashboard — Power BI UI/UX Design
 
-A Power BI report built as a practical exercise in **modern dashboard UI/UX design**. The focus was on creating a polished, navigable report experience using page layouts, visual hierarchy, colour, KPI cards, navigation and interactive filtering.
-
-## Dashboard Preview
-
-![Home page](Screenshots/Sales_Analysis_Home.jpg)
-
-![Period analysis page](Screenshots/Sales_Analysis_Period.jpg)
+A Power BI report built as a practical exercise in **modern dashboard UI/UX design**. The focus is on creating a polished, navigable report experience through page layout, visual hierarchy, colour, KPI cards, navigation and interactive filtering.
 
 ## Design Focus
 
-- Modern, branded dashboard layout with a consistent colour palette.
+- Modern report layout with a consistent colour palette.
 - Landing page with navigation to detailed report sections.
 - KPI cards and supporting visual summaries.
 - Sidebar navigation and slicers for exploring the report.
@@ -20,20 +14,19 @@ A Power BI report built as a practical exercise in **modern dashboard UI/UX desi
 
 | Page | Purpose |
 |---|---|
-| Home | Introduces the report and summarizes Units Sold, Net Sales, Cost of Goods and Net Profit. |
-| Period | Presents sales and profitability KPIs, monthly trend charts and a detailed period table. |
+| **Home** | Introduces the report and summarizes Units Sold, Net Sales, Cost of Goods and Net Profit. |
+| **Period** | Presents sales and profitability KPIs, monthly trend charts and a detailed period table. |
 
 The report covers **September 2021 – December 2022**. The exported report shows 1,125,788 units sold, gross sales of approximately $127.9M, net sales of approximately $118.7M, cost of goods of approximately $101.8M and profit of approximately $16.9M.
 
 ## Tools
 
 - **Microsoft Power BI Desktop** — report design and interactive dashboard development.
-- **Power Query / DAX** — used within the PBIX where applicable; specific transformations and measure formulas have not been documented in this project README.
+- **Power Query / DAX** — used within the PBIX; specific transformations and measure formulas are not documented here.
 
-## Files
+## Project Files
 
-- `Sales Analysis Report A.pbix` — interactive Power BI report.
-- `Screenshots/` — exported dashboard page previews.
+The project package contains the Power BI report and exported page screenshots. These binary assets are not yet present in this GitHub folder; the README and project folder have been added first.
 
 ## Note
 
